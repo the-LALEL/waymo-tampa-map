@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Waymo Tampa Map v2.1 — Trip Check, GPS &amp; South Tampa Anchors</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="theme-color" content="#2563eb" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      overflow: hidden;
+    }
+    #map {
+      width: 100%;
+      height: calc(100vh - 56px);
+      min-height: 500px;
+      z-index: 1;
+    }
+    .blue-dot-pulse {
+      width: 18px;
+      height: 18px;
+      background: #2563eb;
+      border: 3px solid #ffffff;
+      border-radius: 9999px;
+      box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.28), 0 2px 6px rgba(0, 0, 0, 0.3);
+    }
+    .anchor-dot {
+      width: 13px;
+      height: 13px;
+      border-radius: 9999px;
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.35);
+    }
+    .curb-target {
+      width: 14px;
+      height: 14px;
+      border-radius: 9999px;
+      background: #10b981;
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.25), 0 2px 6px rgba(0, 0, 0, 0.28);
+    }
+    input[type="range"] {
+      accent-color: #2563eb;
+    }
+  </style>
+</head>
+<body class="flex flex-col h-screen">
+  <!-- Top Bar -->
+  <header class="h-14 bg-white border-b border-slate-200 px-3 sm:px-4 flex items-center justify-between gap-2 shrink-0 z-30 shadow-sm">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <div class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-sm">
+        W
+      </div>
+      <div class="min-w-0">
+        <div class="flex items-center gap-2">
+          <h1 class="text-sm sm:text-base font-semibold text-slate-900 truncate leading-tight">
+            Waymo Tampa Map v2.1
+          </h1>
+          <span class="hidden sm:inline-flex items-center px-1.5 py-0.5 rounded-md text-[10px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+            91.2 sq mi • 24/7 Surface Streets
+          </span>
+        </div>
+        <p class="text-[11px] text-slate-500 truncate leading-tight">
+          Search Tampa, check Origin → Destination trips, or find nearest valid curb
+        </p>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-1.5 shrink-0">
+      <div class="hidden lg:flex items-center bg-slate-100 p-1 rounded-lg border border-slate-200">
+        <button id="btnZoomSouthTampa" type="button" class="px-2.5 py-1 text-xs font-medium rounded-md bg-white text-blue-700 shadow-sm transition">South Tampa</button>
+        <button id="btnZoomFull" type="button" class="px-2.5 py-1 text-xs font-medium rounded-md text-slate-600 hover:text-slate-900 transition">Full Zone</button>
+        <button id="btnZoomDavis" type="button" class="px-2.5 py-1 text-xs font-medium rounded-md text-slate-600 hover:text-slate-900 transition">Davis Islands</button>
+        <button id="btnZoomTPA" type="button" class="px-2.5 py-1 text-xs font-medium rounded-md text-slate-600 hover:text-slate-900 transition">TPA Cutout</button>
+      </div>
+
+      <button id="btnLocateMe" type="button" title="Check my live GPS location" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v3m0 14v3m10-10h-3M5 12H2m15.364-5.364A7.5 7.5 0 116.636 17.364 7.5 7.5 0 0117.364 6.636z" />
+        </svg>
+        <span class="hidden sm:inline">GPS</span>
+      </button>
+
+      <button id="btnToggleAnchors" type="button" aria-label="Toggle South Tampa anchors" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200 hover:bg-blue-100 transition">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+        <span class="hidden sm:inline">Anchors</span>
+      </button>
+
+      <button id="btnTogglePanel" type="button" aria-label="Toggle map controls" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white hover:bg-slate-800 transition shadow-sm">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+        </svg>
+        <span class="hidden sm:inline">Layers &amp; Export</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Map Wrapper -->
+  <main class="relative flex-1 w-full overflow-hidden">
+    <div id="map"></div>
+
+    <!-- Floating Toast -->
+    <div id="toast" class="hidden fixed top-16 left-1/2 -translate-x-1/2 z-[1200] bg-slate-900/95 text-white text-xs font-medium px-3.5 py-2 rounded-xl shadow-lg max-w-[90vw] text-center"></div>
+
+    <!-- Left Anchors & Custom Pins Drawer -->
+    <aside id="anchorsPanel" class="absolute top-3 left-3 z-[1000] w-72 max-w-[calc(100vw-24px)] max-h-[calc(100%-108px)] flex flex-col bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-slate-200/90 text-xs transition-all overflow-hidden">
+      <div class="px-3.5 py-2.5 border-b border-slate-200 flex items-center justify-between bg-slate-50/80">
+        <div>
+          <div class="font-semibold text-slate-900">South Tampa Anchors</div>
+          <div class="text-[10px] text-slate-500">Tap any place for trip ETA from Origin &amp; curb check</div>
+        </div>
+        <button id="btnCloseAnchors" type="button" class="p-1 text-slate-400 hover:text-slate-700 rounded-md" aria-label="Close anchors">✕</button>
+      </div>
+      <div id="anchorList" class="p-2 space-y-1.5 overflow-y-auto flex-1"></div>
+      <div id="customPinsSection" class="border-t border-slate-200 p-2 bg-slate-50/70 hidden">
+        <div class="px-1.5 pb-1 text-[10px] font-semibold uppercase tracking-wider text-slate-500 flex items-center justify-between">
+          <span>Saved Custom Pins</span>
+          <button id="btnClearCustomPins" type="button" class="text-rose-600 hover:underline normal-case font-medium">Clear</button>
+        </div>
+        <div id="customPinList" class="space-y-1 max-h-32 overflow-y-auto"></div>
+      </div>
+    </aside>
+
+    <!-- Right Controls & Export Drawer -->
+    <aside id="controlPanel" class="hidden absolute top-3 right-3 z-[1000] w-72 max-w-[calc(100vw-24px)] max-h-[calc(100%-108px)] overflow-y-auto bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-slate-200/90 p-3.5 text-xs transition-all">
+      <div class="flex items-center justify-between mb-2.5 pb-2 border-b border-slate-200">
+        <span class="font-semibold text-slate-900">Map Layers &amp; Export</span>
+        <button id="btnClosePanel" type="button" class="p-1 text-slate-400 hover:text-slate-700 rounded-md" aria-label="Close controls">✕</button>
+      </div>
+
+      <div class="lg:hidden mb-3 pb-3 border-b border-slate-200">
+        <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Quick Zoom</div>
+        <div class="grid grid-cols-2 gap-1.5">
+          <button id="mBtnZoomSouthTampa" type="button" class="px-2 py-1.5 rounded-lg bg-blue-50 text-blue-700 font-medium border border-blue-200">South Tampa</button>
+          <button id="mBtnZoomFull" type="button" class="px-2 py-1.5 rounded-lg bg-slate-100 text-slate-700 font-medium">Full Zone</button>
+          <button id="mBtnZoomDavis" type="button" class="px-2 py-1.5 rounded-lg bg-slate-100 text-slate-700 font-medium">Davis Islands</button>
+          <button id="mBtnZoomTPA" type="button" class="px-2 py-1.5 rounded-lg bg-slate-100 text-slate-700 font-medium">TPA Cutout</button>
+        </div>
+      </div>
+
+      <div class="mb-3 pb-3 border-b border-slate-200">
+        <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Street Map Style</div>
+        <div class="grid grid-cols-3 gap-1 bg-slate-100 p-1 rounded-lg">
+          <button data-base="streets" type="button" class="base-btn py-1.5 rounded-md font-semibold bg-white text-blue-700 shadow-sm">Streets</button>
+          <button data-base="light" type="button" class="base-btn py-1.5 rounded-md font-medium text-slate-600 hover:text-slate-900">Light</button>
+          <button data-base="satellite" type="button" class="base-btn py-1.5 rounded-md font-medium text-slate-600 hover:text-slate-900">Satellite</button>
+        </div>
+      </div>
+
+      <div class="space-y-3 mb-3 pb-3 border-b border-slate-200">
+        <div>
+          <div class="flex justify-between items-center mb-1">
+            <label for="sliderFill" class="font-medium text-slate-700">Zone Fill Opacity</label>
+            <span id="valFill" class="font-mono text-slate-500">18%</span>
+          </div>
+          <input id="sliderFill" type="range" min="0" max="60" value="18" class="w-full h-1.5 bg-slate-200 rounded-lg cursor-pointer" />
+        </div>
+
+        <label class="flex items-center justify-between cursor-pointer select-none pt-0.5">
+          <span class="font-medium text-slate-700">Dim Outside Service Area</span>
+          <input id="chkMask" type="checkbox" checked class="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500" />
+        </label>
+
+        <label class="flex items-center justify-between cursor-pointer select-none">
+          <span class="font-medium text-slate-700">Show Anchor Pins on Map</span>
+          <input id="chkAnchors" type="checkbox" checked class="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500" />
+        </label>
+      </div>
+
+      <div class="mb-3 pb-3 border-b border-slate-200">
+        <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Export Boundary</div>
+        <div class="grid grid-cols-2 gap-1.5">
+          <button id="btnExportKml" type="button" class="flex items-center justify-center gap-1 px-2.5 py-2 rounded-lg bg-emerald-600 text-white font-semibold hover:bg-emerald-700 transition shadow-sm">
+            <span>↓ KML</span>
+          </button>
+          <button id="btnExportGeoJson" type="button" class="flex items-center justify-center gap-1 px-2.5 py-2 rounded-lg bg-slate-800 text-white font-semibold hover:bg-slate-900 transition shadow-sm">
+            <span>↓ GeoJSON</span>
+          </button>
+        </div>
+        <p class="text-[10px] text-slate-400 mt-1">Import .kml into Google My Maps or .geojson into Home Assistant / QGIS.</p>
+      </div>
+
+      <div class="space-y-1.5 text-[11px] text-slate-600">
+        <div class="flex items-center gap-2">
+          <span class="w-3.5 h-3.5 rounded border-2 border-blue-600 bg-blue-500/20 inline-block shrink-0"></span>
+          <span>Active Waymo Zone (126-vertex Dec 8 boundary)</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="w-3.5 h-3.5 rounded border-2 border-amber-500 bg-amber-400/25 inline-block shrink-0"></span>
+          <span>TPA Airport Exclusion (supervised testing only)</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="w-3.5 h-0.5 border-t-2 border-dashed border-emerald-600 inline-block shrink-0"></span>
+          <span>Nearest valid curb-hop line (for out-of-zone pins)</span>
+        </div>
+        <p class="text-[10px] text-slate-400 pt-1">
+          Surface streets only (no I-275, I-4, Selmon Expy, or Gandy Bridge).
+        </p>
+      </div>
+    </aside>
+
+    <!-- Bottom Thumb-Zone Search & Trip Check Dock -->
+    <div class="absolute bottom-3 left-1/2 -translate-x-1/2 z-[1000] w-[calc(100%-24px)] max-w-xl pointer-events-none flex flex-col gap-2">
+      <!-- Active Pin & Trip Check Card -->
+      <div id="resultCard" class="hidden pointer-events-auto bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-slate-200/90 p-3 text-xs">
+        <div class="flex items-start justify-between gap-2">
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span id="resBadge" class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold"></span>
+              <span id="resTitle" class="font-semibold text-slate-900 truncate"></span>
+            </div>
+            <p id="resDetail" class="text-[11px] text-slate-600 mt-1 leading-snug"></p>
+          </div>
+          <button id="btnClearPin" type="button" class="text-slate-400 hover:text-slate-700 p-1 shrink-0" aria-label="Clear pin">✕</button>
+        </div>
+
+        <!-- Surface-Street Trip Check Summary (From Origin) -->
+        <div id="tripBox" class="hidden mt-2 p-2 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-between gap-2 flex-wrap">
+          <div class="min-w-0">
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Trip Check from <span id="tripOriginLabel">Sun Bay South</span></div>
+            <div id="tripStats" class="text-[11px] font-semibold text-slate-800 mt-0.5"></div>
+            <div id="tripFareNote" class="text-[10px] text-slate-500"></div>
+          </div>
+          <button id="btnShareEta" type="button" class="shrink-0 px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-[11px] transition shadow-sm">
+            Share ETA
+          </button>
+        </div>
+
+        <div id="savePinForm" class="hidden mt-2 pt-2 border-t border-slate-100 flex items-center gap-1.5">
+          <input id="savePinInput" type="text" placeholder="Pin label..." class="flex-1 px-2.5 py-1 rounded-lg border border-slate-300 text-xs focus:outline-none focus:border-blue-500" />
+          <button id="btnConfirmSavePin" type="button" class="px-2.5 py-1 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-700 transition">Save</button>
+          <button id="btnCancelSavePin" type="button" class="px-2 py-1 rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Cancel</button>
+        </div>
+
+        <div class="mt-2 pt-2 border-t border-slate-100 flex items-center gap-1.5 flex-wrap">
+          <button id="btnSavePin" type="button" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 font-medium transition">
+            ★ Save Pin
+          </button>
+          <button id="btnSetOrigin" type="button" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 font-medium transition">
+            Set as Origin
+          </button>
+          <a id="lnkGoogleMaps" href="#" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 font-medium transition">
+            Google Maps ↗
+          </a>
+          <a id="lnkNearestCurb" href="#" target="_blank" rel="noopener noreferrer" class="hidden px-2.5 py-1 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold transition">
+            Nearest Curb ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Autocomplete Dropdown -->
+      <div id="searchDropdown" class="hidden pointer-events-auto bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden max-h-56 overflow-y-auto divide-y divide-slate-100"></div>
+
+      <!-- Search Input Pill -->
+      <div class="pointer-events-auto bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-slate-200/90 flex items-center px-3 py-2 gap-2">
+        <svg class="w-4 h-4 text-slate-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+        </svg>
+        <input
+          id="searchInput"
+          type="text"
+          autocomplete="off"
+          placeholder="Search any Tampa address or place (e.g., Armature Works, Publix, TPA)..."
+          class="flex-1 bg-transparent text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:outline-none min-w-0"
+        />
+        <span id="searchSpinner" class="hidden text-[11px] text-blue-600 font-medium shrink-0">Searching…</span>
+        <button id="btnClearSearch" type="button" class="hidden text-slate-400 hover:text-slate-700 px-1 text-xs shrink-0" aria-label="Clear search">✕</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const DATA = {"outer": [[28.081812, -82.40748], [28.082007, -82.440619], [28.082787, -82.442607], [28.082007, -82.455642], [28.069531, -82.4552], [28.060759, -82.456305], [28.057444, -82.456084], [28.056469, -82.456747], [28.036581, -82.456747], [28.035216, -82.45763], [28.034631, -82.459619], [28.034436, -82.466468], [28.035021, -82.484584], [28.037166, -82.489223], [28.037556, -82.501595], [28.039701, -82.506897], [28.027611, -82.506897], [28.027221, -82.507339], [28.026831, -82.517723], [28.027026, -82.544676], [28.027221, -82.546665], [28.013568, -82.547106], [28.013178, -82.547548], [28.012398, -82.551304], [28.012008, -82.56456], [27.996013, -82.564781], [27.986649, -82.561688], [27.983528, -82.561688], [27.982942, -82.562571], [27.982942, -82.565443], [27.974162, -82.567653], [27.971626, -82.572292], [27.968699, -82.57185], [27.96304, -82.575164], [27.961284, -82.571629], [27.961284, -82.568757], [27.966162, -82.562571], [27.965187, -82.559478], [27.965772, -82.555723], [27.965382, -82.554618], [27.959333, -82.548874], [27.953088, -82.548874], [27.949575, -82.547106], [27.940207, -82.545339], [27.939817, -82.544897], [27.940402, -82.542467], [27.940207, -82.540037], [27.93806, -82.537606], [27.934157, -82.535397], [27.920883, -82.537165], [27.893745, -82.53606], [27.891012, -82.537165], [27.88984, -82.542688], [27.884177, -82.543351], [27.883201, -82.542909], [27.883005, -82.534293], [27.88242, -82.533409], [27.872265, -82.533851], [27.866991, -82.540258], [27.86621, -82.533409], [27.865429, -82.531862], [27.863866, -82.532304], [27.86328, -82.536502], [27.8541, -82.537165], [27.853905, -82.521479], [27.858007, -82.517944], [27.865038, -82.517944], [27.871093, -82.507339], [27.870312, -82.506235], [27.864648, -82.503584], [27.864452, -82.495188], [27.86621, -82.493863], [27.866405, -82.48834], [27.873632, -82.487014], [27.877147, -82.4837], [27.877928, -82.481933], [27.884177, -82.480386], [27.887301, -82.478398], [27.890035, -82.480165], [27.892378, -82.483921], [27.900774, -82.48856], [27.909365, -82.489223], [27.913074, -82.49077], [27.91854, -82.489886], [27.922445, -82.485467], [27.927715, -82.47663], [27.931033, -82.472654], [27.9324, -82.468456], [27.934937, -82.466247], [27.935328, -82.462491], [27.933181, -82.462049], [27.923421, -82.463816], [27.907803, -82.463154], [27.907022, -82.45984], [27.906241, -82.449235], [27.90956, -82.444375], [27.916393, -82.444596], [27.922445, -82.44791], [27.934157, -82.447689], [27.942159, -82.443712], [27.94294, -82.442828], [27.948014, -82.442828], [27.948795, -82.439735], [27.947624, -82.4362], [27.950356, -82.433991], [27.950551, -82.428026], [27.953869, -82.42184], [27.95543, -82.411456], [27.95582, -82.411015], [27.961089, -82.411015], [27.961674, -82.413224], [27.963235, -82.412561], [27.964601, -82.405933], [27.964016, -82.400189], [27.967919, -82.399968], [27.97943, -82.384945], [27.980406, -82.382515], [27.980601, -82.37191], [27.990746, -82.37191], [27.993672, -82.368155], [27.996988, -82.368375], [27.997379, -82.391131], [27.997964, -82.392015], [28.070506, -82.392678], [28.070896, -82.406596], [28.071286, -82.407038]], "hole": [[27.999134, -82.523909], [27.999524, -82.529874], [27.996598, -82.532304], [27.996598, -82.546444], [27.96304, -82.547106], [27.960504, -82.545339], [27.959528, -82.541583], [27.959723, -82.524351], [27.966553, -82.523467], [27.966553, -82.510874], [27.966943, -82.510432], [27.974553, -82.508665], [27.975138, -82.523246], [27.975723, -82.52413], [27.993867, -82.523909], [27.995428, -82.523025], [27.997574, -82.523025]], "blueDot": [27.886, -82.520], "cropBounds": [[28.102472, -82.590408], [27.815613, -82.352469]], "anchors": [{"id": "home", "name": "Sun Bay South", "tag": "Anchor", "lat": 27.886, "lng": -82.520, "note": "Sun Bay South pickup area (33611)"}, {"id": "publix1808", "name": "Publix #1808 (Gandy)", "tag": "Grocery", "lat": 27.895044, "lng": -82.503251, "note": "3617 W Gandy Blvd \u2022 Preferred store"}, {"id": "hydepark", "name": "Hyde Park Village", "tag": "Errand", "lat": 27.935238, "lng": -82.476267, "note": "1602 W Snow Ave \u2022 Eyewear fitting stop"}, {"id": "intlplaza", "name": "International Plaza", "tag": "Errand / TPA Edge", "lat": 27.963812, "lng": -82.520743, "note": "2223 N Westshore Blvd \u2022 Nearest covered hub to TPA"}, {"id": "tgh", "name": "Tampa General Hospital", "tag": "Medical", "lat": 27.93753, "lng": -82.459285, "note": "Davis Islands \u2022 1 Tampa General Cir"}, {"id": "downtown", "name": "Downtown / Riverwalk", "tag": "Downtown", "lat": 27.947247, "lng": -82.460583, "note": "400 N Ashley Dr \u2022 Surface-street access"}, {"id": "tpa", "name": "Tampa Intl Airport (TPA)", "tag": "Excluded", "lat": 27.980118, "lng": -82.535026, "note": "Public pickups unavailable \u2022 Tap for nearest Westshore curb"}], "matchScore": 0.8149};
+    const CUSTOM_PINS_KEY = "waymo_tampa_custom_pins_v2";
+    let tripOrigin = { lat: DATA.blueDot[0], lng: DATA.blueDot[1], name: "Sun Bay South" };
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.add("hidden"), 3200);
+    }
+
+    // --- Geometry: Point-in-Polygon + Exact 143-Edge Nearest Boundary Math ---
+    function pointInRing(lat, lng, ring) {
+      let inside = false;
+      for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+        const yi = ring[i][0], xi = ring[i][1];
+        const yj = ring[j][0], xj = ring[j][1];
+        const intersect = ((yi > lat) !== (yj > lat)) &&
+          (lng < ((xj - xi) * (lat - yi)) / ((yj - yi) || 1e-15) + xi);
+        if (intersect) inside = !inside;
+      }
+      return inside;
+    }
+
+    function haversineMeters(lat1, lng1, lat2, lng2) {
+      const R = 6371000;
+      const toRad = d => d * Math.PI / 180;
+      const dLat = toRad(lat2 - lat1);
+      const dLng = toRad(lng2 - lng1);
+      const a = Math.sin(dLat / 2) ** 2 +
+        Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLng / 2) ** 2;
+      return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    }
+
+    function closestPointOnSegment(lat, lng, aLat, aLng, bLat, bLng) {
+      const cosLat = Math.cos(lat * Math.PI / 180);
+      const ax = aLng * cosLat, ay = aLat;
+      const bx = bLng * cosLat, by = bLat;
+      const px = lng * cosLat, py = lat;
+      const dx = bx - ax, dy = by - ay;
+      const lenSq = dx * dx + dy * dy;
+      let t = lenSq > 0 ? ((px - ax) * dx + (py - ay) * dy) / lenSq : 0;
+      t = Math.max(0, Math.min(1, t));
+      const cLat = aLat + t * (bLat - aLat);
+      const cLng = aLng + t * (bLng - aLng);
+      return { lat: cLat, lng: cLng, distM: haversineMeters(lat, lng, cLat, cLng) };
+    }
+
+    function nearestEdge(lat, lng, rings) {
+      let best = { lat, lng, distM: Infinity, ringIndex: 0 };
+      rings.forEach((ring, rIdx) => {
+        for (let i = 0; i < ring.length; i++) {
+          const a = ring[i];
+          const b = ring[(i + 1) % ring.length];
+          const cand = closestPointOnSegment(lat, lng, a[0], a[1], b[0], b[1]);
+          if (cand.distM < best.distM) {
+            best = { ...cand, ringIndex: rIdx };
+          }
+        }
+      });
+      return best;
+    }
+
+    function evaluateLocation(lat, lng) {
+      const inOuter = pointInRing(lat, lng, DATA.outer);
+      const inHole = pointInRing(lat, lng, DATA.hole);
+      const allRings = [DATA.outer, DATA.hole];
+      if (inOuter && inHole) {
+        const curb = nearestEdge(lat, lng, [DATA.hole]);
+        return { status: "tpa", label: "TPA Airport Exclusion", curb };
+      }
+      if (inOuter) {
+        const edge = nearestEdge(lat, lng, allRings);
+        return { status: "inside", label: "Inside Waymo Zone", curb: edge };
+      }
+      const curb = nearestEdge(lat, lng, [DATA.outer]);
+      return { status: "outside", label: "Outside Service Area", curb };
+    }
+
+    function formatDistance(meters) {
+      const miles = meters / 1609.344;
+      const feet = Math.round(meters * 3.28084);
+      const walkMin = Math.max(1, Math.round(miles / 3.0 * 60));
+      if (feet < 1000) {
+        return `${feet.toLocaleString()} ft (${miles.toFixed(2)} mi • ~${walkMin} min walk)`;
+      }
+      return `${miles.toFixed(2)} mi (${feet.toLocaleString()} ft • ~${walkMin} min walk)`;
+    }
+
+    function estimateSurfaceTrip(fromLat, fromLng, toLat, toLng) {
+      const straightMi = haversineMeters(fromLat, fromLng, toLat, toLng) / 1609.344;
+      const roadMi = straightMi * 1.26;
+      const etaMin = Math.max(4, Math.round((roadMi / 21.5) * 60 + 2));
+      return { roadMi, etaMin };
+    }
+
+    // --- Map Initialization ---
+    const map = L.map("map", {
+      center: [27.905, -82.502],
+      zoom: 13,
+      zoomControl: false,
+      preferCanvas: true,
+    });
+    L.control.zoom({ position: "topright" }).addTo(map);
+
+    const basemaps = {
+      streets: L.tileLayer(
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+        { maxZoom: 19, attribution: "Tiles &copy; Esri" }
+      ),
+      light: L.tileLayer(
+        "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+        { maxZoom: 16, attribution: "Tiles &copy; Esri" }
+      ),
+      satellite: L.layerGroup([
+        L.tileLayer(
+          "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+          { maxZoom: 19, attribution: "Tiles &copy; Esri" }
+        ),
+        L.tileLayer(
+          "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}",
+          { maxZoom: 19, opacity: 0.9 }
+        ),
+        L.tileLayer(
+          "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
+          { maxZoom: 19, opacity: 0.95 }
+        ),
+      ]),
+    };
+    let activeBase = basemaps.streets.addTo(map);
+
+    const worldBox = [[27.0, -83.5], [27.0, -81.5], [29.0, -81.5], [29.0, -83.5]];
+    const outsideMask = L.polygon([worldBox, DATA.outer], {
+      color: "none",
+      fillColor: "#0f172a",
+      fillOpacity: 0.22,
+      interactive: false,
+    }).addTo(map);
+
+    const waymoZone = L.polygon([DATA.outer, DATA.hole], {
+      color: "#2563eb",
+      weight: 3,
+      fillColor: "#3b82f6",
+      fillOpacity: 0.18,
+      interactive: false,
+    }).addTo(map);
+
+    const tpaHighlight = L.polygon(DATA.hole, {
+      color: "#d97706",
+      weight: 2.2,
+      dashArray: "6 5",
+      fillColor: "#f59e0b",
+      fillOpacity: 0.16,
+      interactive: false,
+    }).addTo(map);
+
+    L.marker(DATA.blueDot, {
+      icon: L.divIcon({
+        className: "",
+        html: '<div class="blue-dot-pulse"></div>',
+        iconSize: [18, 18],
+        iconAnchor: [9, 9],
+      }),
+      zIndexOffset: 400,
+    }).addTo(map).on("click", () => {
+      selectLocation(DATA.blueDot[0], DATA.blueDot[1], "Sun Bay South", "Sun Bay South pickup area (33611)");
+    });
+
+    const anchorLayer = L.layerGroup().addTo(map);
+    const activeSelectionLayer = L.layerGroup().addTo(map);
+    let currentSelection = null;
+
+    function getCustomPins() {
+      try {
+        return JSON.parse(localStorage.getItem(CUSTOM_PINS_KEY) || "[]");
+      } catch {
+        return [];
+      }
+    }
+
+    function saveCustomPins(pins) {
+      try {
+        localStorage.setItem(CUSTOM_PINS_KEY, JSON.stringify(pins));
+      } catch {}
+    }
+
+    function renderAnchorMarkers() {
+      anchorLayer.clearLayers();
+      DATA.anchors.forEach(a => {
+        if (a.id === "home") return;
+        const ev = evaluateLocation(a.lat, a.lng);
+        const bg = ev.status === "inside" ? "#10b981" : (ev.status === "tpa" ? "#f59e0b" : "#e11d48");
+        const m = L.marker([a.lat, a.lng], {
+          icon: L.divIcon({
+            className: "",
+            html: `<div class="anchor-dot" style="background:${bg}"></div>`,
+            iconSize: [13, 13],
+            iconAnchor: [6.5, 6.5],
+          }),
+        }).bindTooltip(a.name, { direction: "top", offset: [0, -6] });
+        m.on("click", () => selectLocation(a.lat, a.lng, a.name, a.note));
+        anchorLayer.addLayer(m);
+      });
+
+      getCustomPins().forEach(p => {
+        const m = L.marker([p.lat, p.lng], {
+          icon: L.divIcon({
+            className: "",
+            html: '<div class="anchor-dot" style="background:#7c3aed"></div>',
+            iconSize: [13, 13],
+            iconAnchor: [6.5, 6.5],
+          }),
+        }).bindTooltip(p.name, { direction: "top", offset: [0, -6] });
+        m.on("click", () => selectLocation(p.lat, p.lng, p.name, "Saved custom pin"));
+        anchorLayer.addLayer(m);
+      });
+    }
+
+    function selectLocation(lat, lng, title, subtitle = "") {
+      const ev = evaluateLocation(lat, lng);
+      currentSelection = { lat, lng, title, subtitle, ev };
+      activeSelectionLayer.clearLayers();
+
+      const pinColor = ev.status === "inside" ? "#10b981" : (ev.status === "tpa" ? "#d97706" : "#e11d48");
+      L.circleMarker([lat, lng], {
+        radius: 8,
+        color: "#ffffff",
+        weight: 3,
+        fillColor: pinColor,
+        fillOpacity: 1,
+      }).addTo(activeSelectionLayer);
+
+      const lnkNearestCurb = document.getElementById("lnkNearestCurb");
+      if (ev.status !== "inside") {
+        L.polyline([[lat, lng], [ev.curb.lat, ev.curb.lng]], {
+          color: "#059669",
+          weight: 3,
+          dashArray: "7 6",
+        }).addTo(activeSelectionLayer);
+
+        L.marker([ev.curb.lat, ev.curb.lng], {
+          icon: L.divIcon({
+            className: "",
+            html: '<div class="curb-target"></div>',
+            iconSize: [14, 14],
+            iconAnchor: [7, 7],
+          }),
+        }).bindTooltip("Nearest valid Waymo curb", { direction: "top", offset: [0, -6] }).addTo(activeSelectionLayer);
+
+        const bounds = L.latLngBounds([[lat, lng], [ev.curb.lat, ev.curb.lng]]).pad(0.45);
+        map.fitBounds(bounds, { maxZoom: 15, animate: true });
+
+        lnkNearestCurb.href = `https://www.google.com/maps/search/?api=1&query=${ev.curb.lat.toFixed(6)},${ev.curb.lng.toFixed(6)}`;
+        lnkNearestCurb.classList.remove("hidden");
+      } else {
+        map.flyTo([lat, lng], Math.max(map.getZoom(), 14), { duration: 0.6 });
+        lnkNearestCurb.classList.add("hidden");
+      }
+
+      const badge = document.getElementById("resBadge");
+      if (ev.status === "inside") {
+        badge.className = "inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800";
+        badge.textContent = "✓ Inside Waymo Zone";
+      } else if (ev.status === "tpa") {
+        badge.className = "inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-100 text-amber-800";
+        badge.textContent = "⚠ TPA Exclusion Cutout";
+      } else {
+        badge.className = "inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-rose-100 text-rose-800";
+        badge.textContent = "✕ Outside Service Area";
+      }
+
+      document.getElementById("resTitle").textContent = title;
+      const distText = ev.status === "inside"
+        ? `${formatDistance(ev.curb.distM).split(" •")[0]} inside nearest boundary edge.`
+        : `Nearest valid Waymo curb is ${formatDistance(ev.curb.distM)} away.`;
+      document.getElementById("resDetail").textContent = subtitle ? `${subtitle} • ${distText}` : distText;
+      document.getElementById("lnkGoogleMaps").href = `https://www.google.com/maps/search/?api=1&query=${lat.toFixed(6)},${lng.toFixed(6)}`;
+
+      // Trip Check from Origin
+      const tripBox = document.getElementById("tripBox");
+      const distFromOriginM = haversineMeters(tripOrigin.lat, tripOrigin.lng, lat, lng);
+      if (distFromOriginM > 120) {
+        const targetLat = ev.status === "inside" ? lat : ev.curb.lat;
+        const targetLng = ev.status === "inside" ? lng : ev.curb.lng;
+        const trip = estimateSurfaceTrip(tripOrigin.lat, tripOrigin.lng, targetLat, targetLng);
+        document.getElementById("tripOriginLabel").textContent = tripOrigin.name;
+        const curbNote = ev.status === "inside" ? "Door-to-door eligible" : "Via nearest valid curb";
+        document.getElementById("tripStats").textContent = `~${trip.roadMi.toFixed(1)} mi • ~${trip.etaMin} min surface streets (${curbNote})`;
+        document.getElementById("tripFareNote").textContent = "No tipping • Surface streets only (no I-275 / Selmon Expy); compare upfront fare vs. UberX + 15% tip.";
+        currentSelection.trip = trip;
+        tripBox.classList.remove("hidden");
+      } else {
+        tripBox.classList.add("hidden");
+      }
+
+      document.getElementById("savePinForm").classList.add("hidden");
+      document.getElementById("resultCard").classList.remove("hidden");
+    }
+
+    map.on("click", e => {
+      const lat = e.latlng.lat;
+      const lng = e.latlng.lng;
+      selectLocation(lat, lng, `Dropped Pin (${lat.toFixed(4)}, ${lng.toFixed(4)})`, "Tapped on map");
+    });
+
+    document.getElementById("btnClearPin").addEventListener("click", () => {
+      activeSelectionLayer.clearLayers();
+      currentSelection = null;
+      document.getElementById("resultCard").classList.add("hidden");
+    });
+
+    document.getElementById("btnSetOrigin").addEventListener("click", () => {
+      if (!currentSelection) return;
+      tripOrigin = { lat: currentSelection.lat, lng: currentSelection.lng, name: currentSelection.title };
+      showToast(`Trip origin set to ${tripOrigin.name}`);
+      document.getElementById("tripBox").classList.add("hidden");
+    });
+
+    document.getElementById("btnShareEta").addEventListener("click", async () => {
+      if (!currentSelection || !currentSelection.trip) return;
+      const curbSuffix = currentSelection.ev.status === "inside" ? "" : " (dropping at nearest valid Waymo curb)";
+      const msg = `Heading to ${currentSelection.title} via Waymo from ${tripOrigin.name} — about ${currentSelection.trip.etaMin} min (~${currentSelection.trip.roadMi.toFixed(1)} mi surface streets)${curbSuffix}.`;
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: "Waymo Trip ETA", text: msg });
+          return;
+        } catch {}
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        try {
+          await navigator.clipboard.writeText(msg);
+          showToast("Copied trip ETA message to clipboard!");
+          return;
+        } catch {}
+      }
+      showToast(msg);
+    });
+
+    // --- Live GPS Locate Me ---
+    document.getElementById("btnLocateMe").addEventListener("click", () => {
+      if (!navigator.geolocation) {
+        showToast("GPS is not supported in this browser.");
+        return;
+      }
+      showToast("Checking GPS location…");
+      navigator.geolocation.getCurrentPosition(
+        pos => {
+          const { latitude, longitude } = pos.coords;
+          selectLocation(latitude, longitude, "My Live GPS Location", "Current device position");
+        },
+        () => {
+          showToast("GPS blocked in Canvas preview — works live once hosted on GitHub Pages HTTPS.");
+        },
+        { enableHighAccuracy: true, timeout: 8000 }
+      );
+    });
+
+    // --- Anchors & Custom Pins Drawer ---
+    function renderAnchorsDrawer() {
+      const list = document.getElementById("anchorList");
+      list.innerHTML = "";
+      DATA.anchors.forEach(a => {
+        const ev = evaluateLocation(a.lat, a.lng);
+        const badgeCls = ev.status === "inside"
+          ? "bg-emerald-50 text-emerald-700 border-emerald-200"
+          : "bg-amber-50 text-amber-700 border-amber-200";
+        const statusTxt = ev.status === "inside" ? "In Zone" : "TPA Cutout";
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "w-full text-left p-2 rounded-xl border border-slate-200/80 hover:border-blue-300 hover:bg-blue-50/40 transition flex items-start justify-between gap-2";
+        btn.innerHTML = `
+          <div class="min-w-0">
+            <div class="font-semibold text-slate-900 truncate">${a.name}</div>
+            <div class="text-[10px] text-slate-500 truncate mt-0.5">${a.note}</div>
+          </div>
+          <span class="shrink-0 px-1.5 py-0.5 rounded-md border text-[10px] font-semibold ${badgeCls}">${statusTxt}</span>
+        `;
+        btn.addEventListener("click", () => {
+          selectLocation(a.lat, a.lng, a.name, a.note);
+          if (window.innerWidth < 768) {
+            document.getElementById("anchorsPanel").classList.add("hidden");
+          }
+        });
+        list.appendChild(btn);
+      });
+
+      const customPins = getCustomPins();
+      const sec = document.getElementById("customPinsSection");
+      const cList = document.getElementById("customPinList");
+      if (!customPins.length) {
+        sec.classList.add("hidden");
+      } else {
+        sec.classList.remove("hidden");
+        cList.innerHTML = "";
+        customPins.forEach((p, idx) => {
+          const row = document.createElement("div");
+          row.className = "flex items-center justify-between gap-1 px-2 py-1.5 rounded-lg bg-white border border-slate-200/80 hover:border-purple-300";
+          row.innerHTML = `
+            <button type="button" class="flex-1 text-left font-medium text-slate-800 truncate">${p.name}</button>
+            <button type="button" class="text-slate-400 hover:text-rose-600 px-1" aria-label="Delete pin">✕</button>
+          `;
+          row.children[0].addEventListener("click", () => selectLocation(p.lat, p.lng, p.name, "Saved custom pin"));
+          row.children[1].addEventListener("click", () => {
+            const next = getCustomPins().filter((_, i) => i !== idx);
+            saveCustomPins(next);
+            renderAnchorsDrawer();
+            renderAnchorMarkers();
+          });
+          cList.appendChild(row);
+        });
+      }
+    }
+
+    const savePinForm = document.getElementById("savePinForm");
+    const savePinInput = document.getElementById("savePinInput");
+
+    document.getElementById("btnSavePin").addEventListener("click", () => {
+      if (!currentSelection) return;
+      savePinInput.value = currentSelection.title;
+      savePinForm.classList.remove("hidden");
+      savePinInput.focus();
+      savePinInput.select();
+    });
+
+    document.getElementById("btnCancelSavePin").addEventListener("click", () => savePinForm.classList.add("hidden"));
+
+    function commitSavePin() {
+      if (!currentSelection) return;
+      const customName = savePinInput.value.trim();
+      if (!customName) return;
+      const pins = getCustomPins();
+      pins.unshift({ name: customName, lat: currentSelection.lat, lng: currentSelection.lng });
+      saveCustomPins(pins.slice(0, 20));
+      savePinForm.classList.add("hidden");
+      renderAnchorsDrawer();
+      renderAnchorMarkers();
+      showToast(`Saved "${customName}"`);
+    }
+
+    document.getElementById("btnConfirmSavePin").addEventListener("click", commitSavePin);
+    savePinInput.addEventListener("keydown", e => {
+      if (e.key === "Enter") { e.preventDefault(); commitSavePin(); }
+      if (e.key === "Escape") savePinForm.classList.add("hidden");
+    });
+
+    document.getElementById("btnClearCustomPins").addEventListener("click", () => {
+      saveCustomPins([]);
+      renderAnchorsDrawer();
+      renderAnchorMarkers();
+    });
+
+    // --- Keyless Tampa Geocoding (ArcGIS Primary + Photon Fallback) ---
+    const searchInput = document.getElementById("searchInput");
+    const searchDropdown = document.getElementById("searchDropdown");
+    const searchSpinner = document.getElementById("searchSpinner");
+    const btnClearSearch = document.getElementById("btnClearSearch");
+    let searchTimer = null;
+    let lastSuggestions = [];
+
+    async function fetchSuggestions(query) {
+      try {
+        const url = `https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/suggest?text=${encodeURIComponent(query)}&searchExtent=-82.65,27.80,-82.30,28.15&maxSuggestions=5&f=pjson`;
+        const res = await fetch(url);
+        if (res.ok) {
+          const data = await res.json();
+          if (data.suggestions && data.suggestions.length) {
+            return data.suggestions.map(s => ({
+              provider: "arcgis",
+              text: s.text,
+              magicKey: s.magicKey,
+            }));
+          }
+        }
+      } catch {}
+
+      try {
+        const url = `https://photon.komoot.io/api/?q=${encodeURIComponent(query)}&lat=27.91&lon=-82.50&limit=5`;
+        const res = await fetch(url);
+        if (res.ok) {
+          const data = await res.json();
+          if (data.features && data.features.length) {
+            return data.features.map(f => {
+              const p = f.properties || {};
+              const label = [p.name, p.street, p.city || p.county, p.state].filter(Boolean).join(", ");
+              return {
+                provider: "photon",
+                text: label || query,
+                lat: f.geometry.coordinates[1],
+                lng: f.geometry.coordinates[0],
+              };
+            });
+          }
+        }
+      } catch {}
+      return [];
+    }
+
+    async function resolveSuggestion(item) {
+      if (item.provider === "photon") {
+        return { lat: item.lat, lng: item.lng, label: item.text };
+      }
+      try {
+        const url = `https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=${encodeURIComponent(item.text)}&magicKey=${encodeURIComponent(item.magicKey || "")}&searchExtent=-82.65,27.80,-82.30,28.15&maxLocations=1&f=pjson`;
+        const res = await fetch(url);
+        if (res.ok) {
+          const data = await res.json();
+          if (data.candidates && data.candidates.length) {
+            const c = data.candidates[0];
+            return { lat: c.location.y, lng: c.location.x, label: c.address || item.text };
+          }
+        }
+      } catch {}
+      return null;
+    }
+
+    function renderDropdown(items) {
+      lastSuggestions = items;
+      if (!items.length) {
+        searchDropdown.classList.add("hidden");
+        return;
+      }
+      searchDropdown.innerHTML = "";
+      items.forEach(item => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "w-full text-left px-3.5 py-2.5 text-xs hover:bg-blue-50 transition flex items-center justify-between gap-2";
+        btn.innerHTML = `<span class="text-slate-800 font-medium truncate">${item.text}</span><span class="text-[10px] text-slate-400 shrink-0">${item.provider === "arcgis" ? "Tampa" : "OSM"}</span>`;
+        btn.addEventListener("click", async () => {
+          searchDropdown.classList.add("hidden");
+          searchInput.value = item.text;
+          searchSpinner.classList.remove("hidden");
+          try {
+            const loc = await resolveSuggestion(item);
+            if (loc) {
+              selectLocation(loc.lat, loc.lng, item.text, loc.label !== item.text ? loc.label : "Tampa search result");
+            }
+          } finally {
+            searchSpinner.classList.add("hidden");
+          }
+        });
+        searchDropdown.appendChild(btn);
+      });
+      searchDropdown.classList.remove("hidden");
+    }
+
+    searchInput.addEventListener("input", () => {
+      const q = searchInput.value.trim();
+      btnClearSearch.classList.toggle("hidden", !q);
+      clearTimeout(searchTimer);
+      if (q.length < 3) {
+        searchDropdown.classList.add("hidden");
+        return;
+      }
+      searchTimer = setTimeout(async () => {
+        searchSpinner.classList.remove("hidden");
+        try {
+          const items = await fetchSuggestions(q);
+          renderDropdown(items);
+        } finally {
+          searchSpinner.classList.add("hidden");
+        }
+      }, 280);
+    });
+
+    searchInput.addEventListener("keydown", async e => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        const q = searchInput.value.trim();
+        if (!q) return;
+        searchSpinner.classList.remove("hidden");
+        try {
+          let items = lastSuggestions.length ? lastSuggestions : await fetchSuggestions(q);
+          if (items.length) {
+            searchDropdown.classList.add("hidden");
+            const loc = await resolveSuggestion(items[0]);
+            if (loc) selectLocation(loc.lat, loc.lng, items[0].text, "Tampa search result");
+          }
+        } finally {
+          searchSpinner.classList.add("hidden");
+        }
+      }
+    });
+
+    btnClearSearch.addEventListener("click", () => {
+      searchInput.value = "";
+      lastSuggestions = [];
+      btnClearSearch.classList.add("hidden");
+      searchDropdown.classList.add("hidden");
+    });
+
+    // --- Android Web Share Target Intake (?title=&text=&url=) ---
+    async function handleSharedLaunch() {
+      const params = new URLSearchParams(window.location.search);
+      const raw = [params.get("title"), params.get("text"), params.get("url")].filter(Boolean).join(" ");
+      if (!raw.trim()) return;
+      const coordMatch = raw.match(/(-?\d{1,2}\.\d{4,})[,\s]+(-?\d{1,3}\.\d{4,})/);
+      if (coordMatch) {
+        const lat = parseFloat(coordMatch[1]);
+        const lng = parseFloat(coordMatch[2]);
+        if (lat > 27 && lat < 29 && lng < -81 && lng > -84) {
+          selectLocation(lat, lng, params.get("title") || "Shared Map Pin", "Opened via Android Share");
+          return;
+        }
+      }
+      const cleaned = raw.replace(/https?:\/\/\S+/g, "").trim();
+      if (cleaned.length >= 3) {
+        searchInput.value = cleaned;
+        const items = await fetchSuggestions(cleaned);
+        if (items.length) {
+          const loc = await resolveSuggestion(items[0]);
+          if (loc) selectLocation(loc.lat, loc.lng, items[0].text, "Opened via Android Share");
+        }
+      }
+    }
+
+    // --- KML & GeoJSON Exports ---
+    function downloadBlob(filename, mime, content) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function toClosedLngLat(ring) {
+      const coords = ring.map(p => [Number(p[1].toFixed(6)), Number(p[0].toFixed(6))]);
+      if (coords.length && (coords[0][0] !== coords[coords.length - 1][0] || coords[0][1] !== coords[coords.length - 1][1])) {
+        coords.push([...coords[0]]);
+      }
+      return coords;
+    }
+
+    document.getElementById("btnExportGeoJson").addEventListener("click", () => {
+      const fc = {
+        type: "FeatureCollection",
+        features: [
+          {
+            type: "Feature",
+            properties: {
+              name: "Waymo Tampa Service Area (Dec 8, 2026)",
+              area_sq_mi: 91.2,
+              hours: "24/7",
+              routing: "Surface streets only",
+            },
+            geometry: {
+              type: "Polygon",
+              coordinates: [toClosedLngLat(DATA.outer), toClosedLngLat(DATA.hole)],
+            },
+          },
+          ...DATA.anchors.map(a => ({
+            type: "Feature",
+            properties: { name: a.name, tag: a.tag, note: a.note },
+            geometry: { type: "Point", coordinates: [a.lng, a.lat] },
+          })),
+          ...getCustomPins().map(p => ({
+            type: "Feature",
+            properties: { name: p.name, tag: "Custom Pin" },
+            geometry: { type: "Point", coordinates: [p.lng, p.lat] },
+          })),
+        ],
+      };
+      downloadBlob("waymo_tampa_dec2026.geojson", "application/geo+json", JSON.stringify(fc, null, 2));
+    });
+
+    document.getElementById("btnExportKml").addEventListener("click", () => {
+      const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      const outerCoords = toClosedLngLat(DATA.outer).map(c => `${c[0]},${c[1]},0`).join(" ");
+      const holeCoords = toClosedLngLat(DATA.hole).map(c => `${c[0]},${c[1]},0`).join(" ");
+      const placemarks = [...DATA.anchors, ...getCustomPins().map(p => ({ ...p, note: "Saved custom pin" }))]
+        .map(a => `    <Placemark>
+      <name>${esc(a.name)}</name>
+      <description>${esc(a.note || "")}</description>
+      <Point><coordinates>${a.lng},${a.lat},0</coordinates></Point>
+    </Placemark>`).join("\n");
+
+      const kml = `<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Waymo Tampa Service Area (Dec 8, 2026)</name>
+    <Style id="waymoZone">
+      <LineStyle><color>ffeb6325</color><width>3</width></LineStyle>
+      <PolyStyle><color>40f6823b</color></PolyStyle>
+    </Style>
+    <Placemark>
+      <name>Waymo Tampa Operating Zone (91.2 sq mi)</name>
+      <description>Dec 8, 2026 expansion • 24/7 surface streets only • TPA excluded</description>
+      <styleUrl>#waymoZone</styleUrl>
+      <Polygon>
+        <outerBoundaryIs><LinearRing><coordinates>${outerCoords}</coordinates></LinearRing></outerBoundaryIs>
+        <innerBoundaryIs><LinearRing><coordinates>${holeCoords}</coordinates></LinearRing></innerBoundaryIs>
+      </Polygon>
+    </Placemark>
+${placemarks}
+  </Document>
+</kml>`;
+      downloadBlob("waymo_tampa_dec2026.kml", "application/vnd.google-earth.kml+xml", kml);
+    });
+
+    // --- UI Controls & Quick Zoom ---
+    const zoomTo = {
+      southTampa: () => map.fitBounds([[27.855, -82.555], [27.955, -82.455]], { padding: [24, 24] }),
+      full: () => map.fitBounds(waymoZone.getBounds(), { padding: [24, 24] }),
+      davis: () => map.fitBounds([[27.905, -82.485], [27.952, -82.438]], { padding: [24, 24] }),
+      tpa: () => map.fitBounds(tpaHighlight.getBounds().pad(0.65), { padding: [24, 24] }),
+    };
+
+    [["btnZoomSouthTampa", "mBtnZoomSouthTampa", "southTampa"],
+     ["btnZoomFull", "mBtnZoomFull", "full"],
+     ["btnZoomDavis", "mBtnZoomDavis", "davis"],
+     ["btnZoomTPA", "mBtnZoomTPA", "tpa"]].forEach(([dId, mId, key]) => {
+      document.getElementById(dId)?.addEventListener("click", zoomTo[key]);
+      document.getElementById(mId)?.addEventListener("click", () => {
+        zoomTo[key]();
+        document.getElementById("controlPanel").classList.add("hidden");
+      });
+    });
+
+    document.querySelectorAll(".base-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        map.removeLayer(activeBase);
+        activeBase = basemaps[btn.dataset.base].addTo(map);
+        document.querySelectorAll(".base-btn").forEach(b => {
+          const on = b === btn;
+          b.className = on
+            ? "base-btn py-1.5 rounded-md font-semibold bg-white text-blue-700 shadow-sm"
+            : "base-btn py-1.5 rounded-md font-medium text-slate-600 hover:text-slate-900";
+        });
+      });
+    });
+
+    document.getElementById("sliderFill").addEventListener("input", e => {
+      const v = Number(e.target.value);
+      document.getElementById("valFill").textContent = `${v}%`;
+      waymoZone.setStyle({ fillOpacity: v / 100 });
+    });
+
+    document.getElementById("chkMask").addEventListener("change", e => {
+      if (e.target.checked) outsideMask.addTo(map);
+      else map.removeLayer(outsideMask);
+    });
+
+    document.getElementById("chkAnchors").addEventListener("change", e => {
+      if (e.target.checked) anchorLayer.addTo(map);
+      else map.removeLayer(anchorLayer);
+    });
+
+    const anchorsPanel = document.getElementById("anchorsPanel");
+    const controlPanel = document.getElementById("controlPanel");
+
+    document.getElementById("btnToggleAnchors").addEventListener("click", () => {
+      anchorsPanel.classList.toggle("hidden");
+      if (window.innerWidth < 768 && !anchorsPanel.classList.contains("hidden")) {
+        controlPanel.classList.add("hidden");
+      }
+    });
+    document.getElementById("btnCloseAnchors").addEventListener("click", () => anchorsPanel.classList.add("hidden"));
+
+    document.getElementById("btnTogglePanel").addEventListener("click", () => {
+      controlPanel.classList.toggle("hidden");
+      if (window.innerWidth < 768 && !controlPanel.classList.contains("hidden")) {
+        anchorsPanel.classList.add("hidden");
+      }
+    });
+    document.getElementById("btnClosePanel").addEventListener("click", () => controlPanel.classList.add("hidden"));
+
+    if (window.innerWidth < 768) {
+      anchorsPanel.classList.add("hidden");
+    }
+
+    renderAnchorsDrawer();
+    renderAnchorMarkers();
+    zoomTo.southTampa();
+    handleSharedLaunch();
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
